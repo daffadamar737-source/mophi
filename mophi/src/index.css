@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --pln: #0b4f8a;
+    --pln-dark: #07305a;
+  }
+  body { @apply bg-slate-100 text-slate-900 font-sans; }
+  .dark body { @apply bg-slate-950 text-slate-100; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-slate-300 rounded; }
+  .dark ::-webkit-scrollbar-thumb { @apply bg-slate-600; }
+}
+
+@layer components {
+  .badge-jtm  { @apply inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800; }
+  .badge-jtr  { @apply inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800; }
+  .badge-gardu{ @apply inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800; }
+  .status-r   { @apply bg-red-500 text-white border-red-500; }
+  .status-o   { @apply bg-amber-500 text-white border-amber-500; }
+  .status-g   { @apply bg-emerald-600 text-white border-emerald-600; }
+}
